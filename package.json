@@ -15,7 +15,7 @@
     "test": "node --test \"src/**/*.test.ts\" \"api/**/*.test.ts\""
   },
   "dependencies": {
-    "@base-ui/react": "^1.9.0",
+    "@base-ui/react": "^1.10.0",
     "@fontsource-variable/lora": "^5.3.1",
     "@fontsource-variable/nunito-sans": "^5.3.1",
     "class-variance-authority": "^0.7.1",
