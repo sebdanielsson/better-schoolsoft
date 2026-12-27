@@ -3,7 +3,6 @@
   "extends": ["github>sebdanielsson/renovate-config"],
   "rangeStrategy": "bump",
   "semanticCommits": "enabled",
-  "minimumReleaseAge": "3 days",
   "packageRules": [
     {
       "groupName": "all patch dependencies (manual)",
