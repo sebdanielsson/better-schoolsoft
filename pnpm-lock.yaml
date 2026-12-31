@@ -189,11 +189,11 @@ importers:
         specifier: ^1.10.0
         version: 1.10.0(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@fontsource-variable/lora':
-        specifier: ^6.0.1
-        version: 6.0.1
+        specifier: ^6.0.2
+        version: 6.0.2
       '@fontsource-variable/nunito-sans':
-        specifier: ^6.0.1
-        version: 6.0.1
+        specifier: ^6.0.2
+        version: 6.0.2
       class-variance-authority:
         specifier: ^0.7.1
         version: 0.7.1
@@ -459,11 +459,11 @@ packages:
   '@floating-ui/utils@0.2.13':
     resolution: {integrity: sha512-5dSoJ3TQsGLtUbvINWs/cpQv8VIzMF7s3axJYsYdhE7D8CFVwT60c3RTEuXZVCmwlIp36dqaeBQ5mvy4c0A2jg==}
 
-  '@fontsource-variable/lora@6.0.1':
-    resolution: {integrity: sha512-1fPtwynkNqGzY6aM5zlGQxA+akDED07+AdyQw49XWrSuk9Zt13AcLop6Y1PovZaygMz8p69xfboiveoglqFsvQ==}
+  '@fontsource-variable/lora@6.0.2':
+    resolution: {integrity: sha512-R7fKKacZS90Oz87+H63iJgF5iESoOSYcrngpyM9dny/xIpNRxlOYEADpjSGbkoRkZFl0T/eKvHp55+UGuDlqZw==}
 
-  '@fontsource-variable/nunito-sans@6.0.1':
-    resolution: {integrity: sha512-znB7P3ArJb5l6/SrgANmiKfgpjWi4ky2CC74OztSQitK/FG3HfFbwa3j+JcnbgXniGBsJFgG1y87RZYNwfcPhw==}
+  '@fontsource-variable/nunito-sans@6.0.2':
+    resolution: {integrity: sha512-Xc5PmdwAFX85y5vWPNwBERvmb8bbNpo9Ln5dLzytUUU1PN106IshrEih45aRahM9DdsnF8X2+Nom666LWgQpdw==}
 
   '@isaacs/nonrecursive-glob-match@1.1.13':
     resolution: {integrity: sha512-ap2HdFYRGVOtvlEWco4U6rroKG8eFIjVCZPggbCBzctGQ/b/U6AFpfYiQazEkpo7aHxf6e7rJjjuRttbcgCylQ==}
@@ -2652,9 +2652,9 @@ snapshots:
 
   '@floating-ui/utils@0.2.13': {}
 
-  '@fontsource-variable/lora@6.0.1': {}
+  '@fontsource-variable/lora@6.0.2': {}
 
-  '@fontsource-variable/nunito-sans@6.0.1': {}
+  '@fontsource-variable/nunito-sans@6.0.2': {}
 
   '@isaacs/nonrecursive-glob-match@1.1.13': {}
 
